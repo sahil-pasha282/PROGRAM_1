@@ -35,7 +35,7 @@ $ git pull origin master
 
 program_7
 $ git tag v1.0 
-$ git tag v1.0 <commit-SHA>  
+$ git tag  
 
 program_8
 $ git cherry-pick <start-commit>^..<end-commit>  
@@ -56,6 +56,38 @@ $ git log -n 5
 program_12
 $ git revert xyz12345  
 
+program steps
+mkdir sahil
+cd sahil
+git init
+git config --global user.name "sahil"
+git config --global user.email "pashasahil282@gmail.com"
+notepad sahil
+git add .
+git commit -m "hello all"
+git branch -M main
+git status
+git checkout -b feature
+notepad sahil2
+git add .
+git commit
+git commit -m "hiii all"
+git remote add origin "https://github.com/sahil-pasha282/sahil-project1.git"
+git push -u origin feature
+git pull origin feature
+
+
+git log --oneline --graph --all
+git checkout main
+git cherry-pick 9df0b71
+git log --oneline --graph --all
+
+git log --author="sahil" --since="2026-01-01" --until="2026-12-31
+
+git log -n 5
+
+git revert  9df0b71
+git log --oneline --graph --all
 
 
 
